@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain-google-genai
+langchain
+chromadb
+pypdf
+python-multipart
+pillow
+python-dotenv
+fpdf
