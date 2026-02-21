@@ -27,3 +27,12 @@ coverage/
 # IDEs
 .vscode/
 .idea/
+
+# Logs and temporary files
+*.log
+full_traceback.txt
+tracked_files.txt
+
+# Databases
+chroma_db/
+backend/chroma_db/
