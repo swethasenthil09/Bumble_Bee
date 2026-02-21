@@ -1,0 +1,12 @@
+Attempting to import backend.main...
+
+--- Traceback ---
+Traceback (most recent call last):
+  File "D:\Bumblebee\debug_import.py", line 11, in <module>
+    from backend import main
+  File "D:\Bumblebee\backend\main.py", line 14, in <module>
+    from .vision import VisionSystem
+  File "D:\Bumblebee\backend\vision.py", line 6, in <module>
+    import imghdr
+ModuleNotFoundError: No module named 'imghdr'
+-----------------
